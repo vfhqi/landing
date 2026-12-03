@@ -1,10 +1,24 @@
 {
  "_meta": {
-  "price_date": "2026-12-02",
+  "price_date": "2026-12-03",
   "written_by": "scripts/capital_deployment_reports.py 1.3-2026-12-01",
   "source": "databases/universe-master.json apm_priority (Notion) + pms-data/daily-classification/latest.json"
  },
  "stocks": [
+  {
+   "ticker": "KNOS-GB",
+   "name": "Kainos",
+   "priority": "Very High",
+   "held": false,
+   "classification": "Reinforcing / Proven S2 Core Investment",
+   "step": 3,
+   "step_name": "trigger day",
+   "route": "Add on Healthy Retest",
+   "date": "2026-12-03",
+   "confirmation": true,
+   "stated_intention_open_lines": 0,
+   "in_classification_file": true
+  },
   {
    "ticker": "ASKER-SE",
    "name": "Asker Healthcare",
@@ -90,20 +104,6 @@
    "in_classification_file": true
   },
   {
-   "ticker": "KNOS-GB",
-   "name": "Kainos",
-   "priority": "Very High",
-   "held": false,
-   "classification": "Reinforcing / Proven S2 Core Investment",
-   "step": 2,
-   "step_name": "Late Stage Indicator",
-   "route": "Add on Healthy Retest",
-   "date": null,
-   "confirmation": false,
-   "stated_intention_open_lines": 0,
-   "in_classification_file": true
-  },
-  {
    "ticker": "NOLA.B-SE",
    "name": "Nolato",
    "priority": "Very High",
@@ -127,6 +127,34 @@
    "step_name": "Late Stage Indicator",
    "route": "5-day Moving Average Turned Up",
    "date": "2026-11-26",
+   "confirmation": false,
+   "stated_intention_open_lines": 0,
+   "in_classification_file": true
+  },
+  {
+   "ticker": "ORSTED-DK",
+   "name": "Orsted",
+   "priority": "Very High",
+   "held": false,
+   "classification": "Collapsing / S4 Speculative Bet",
+   "step": 2,
+   "step_name": "Late Stage Indicator",
+   "route": "10-day Moving Average Turned Up",
+   "date": "2026-12-03",
+   "confirmation": false,
+   "stated_intention_open_lines": 0,
+   "in_classification_file": true
+  },
+  {
+   "ticker": "RI-FR",
+   "name": "Pernod Ricard",
+   "priority": "Very High",
+   "held": false,
+   "classification": "Inflecting / S1→S2 Probing Bet",
+   "step": 2,
+   "step_name": "Late Stage Indicator",
+   "route": "10-day Moving Average Turned Up",
+   "date": "2026-12-03",
    "confirmation": false,
    "stated_intention_open_lines": 0,
    "in_classification_file": true
@@ -169,7 +197,7 @@
    "step_name": "Late Stage Indicator",
    "route": "5-day Moving Average Turned Up",
    "date": "2026-11-25",
-   "confirmation": true,
+   "confirmation": false,
    "stated_intention_open_lines": 0,
    "in_classification_file": true
   },
@@ -183,20 +211,6 @@
    "step_name": "Late Stage Indicator",
    "route": "150-day Moving Average Crossed above the 200-day Moving Average",
    "date": "2026-12-01",
-   "confirmation": false,
-   "stated_intention_open_lines": 0,
-   "in_classification_file": true
-  },
-  {
-   "ticker": "VITR-SE",
-   "name": "Vitrolife",
-   "priority": "Very High",
-   "held": false,
-   "classification": "Inflecting / S1→S2 Probing Bet",
-   "step": 2,
-   "step_name": "Late Stage Indicator",
-   "route": "10-day Moving Average Turned Up",
-   "date": "2026-12-02",
    "confirmation": false,
    "stated_intention_open_lines": 0,
    "in_classification_file": true
@@ -244,34 +258,6 @@
    "in_classification_file": true
   },
   {
-   "ticker": "ORSTED-DK",
-   "name": "Orsted",
-   "priority": "Very High",
-   "held": false,
-   "classification": "Collapsing / S4 Speculative Bet",
-   "step": 1,
-   "step_name": "Early Stage Indicator",
-   "route": "10-day Moving Average Turned Up",
-   "date": null,
-   "confirmation": false,
-   "stated_intention_open_lines": 0,
-   "in_classification_file": true
-  },
-  {
-   "ticker": "RI-FR",
-   "name": "Pernod Ricard",
-   "priority": "Very High",
-   "held": false,
-   "classification": "Inflecting / S1→S2 Probing Bet",
-   "step": 1,
-   "step_name": "Early Stage Indicator",
-   "route": "10-day Moving Average Turned Up",
-   "date": null,
-   "confirmation": false,
-   "stated_intention_open_lines": 0,
-   "in_classification_file": true
-  },
-  {
    "ticker": "ALIF.B-SE",
    "name": "Addlife",
    "priority": "Very High",
@@ -309,7 +295,7 @@
    "step_name": "no step yet",
    "route": "",
    "date": null,
-   "confirmation": true,
+   "confirmation": false,
    "stated_intention_open_lines": 0,
    "in_classification_file": true
   },
@@ -384,15 +370,15 @@
    "in_classification_file": true
   },
   {
-   "ticker": "ALC-CH",
-   "name": "Alcon",
-   "priority": "High",
+   "ticker": "VITR-SE",
+   "name": "Vitrolife",
+   "priority": "Very High",
    "held": false,
-   "classification": "Bottoming / S1 Speculative Bet",
-   "step": 2,
-   "step_name": "Late Stage Indicator",
-   "route": "5-day Moving Average Turned Up",
-   "date": "2026-11-19",
+   "classification": "Inflecting / S1→S2 Probing Bet",
+   "step": 0,
+   "step_name": "no step yet",
+   "route": "",
+   "date": null,
    "confirmation": false,
    "stated_intention_open_lines": 0,
    "in_classification_file": true
@@ -451,6 +437,20 @@
    "date": null,
    "confirmation": false,
    "stated_intention_open_lines": 1,
+   "in_classification_file": true
+  },
+  {
+   "ticker": "CAP-FR",
+   "name": "Capgemini",
+   "priority": "High",
+   "held": false,
+   "classification": "Inflecting / S1→S2 Probing Bet",
+   "step": 2,
+   "step_name": "Late Stage Indicator",
+   "route": "10-day Moving Average Turned Up",
+   "date": "2026-12-03",
+   "confirmation": false,
+   "stated_intention_open_lines": 0,
    "in_classification_file": true
   },
   {
@@ -566,20 +566,6 @@
    "in_classification_file": true
   },
   {
-   "ticker": "NIBE.B-SE",
-   "name": "Nibe",
-   "priority": "High",
-   "held": false,
-   "classification": "Inflecting / S1→S2 Probing Bet",
-   "step": 2,
-   "step_name": "Late Stage Indicator",
-   "route": "5-day Moving Average Turned Up",
-   "date": "2026-11-27",
-   "confirmation": false,
-   "stated_intention_open_lines": 0,
-   "in_classification_file": true
-  },
-  {
    "ticker": "POSTI-FI",
    "name": "Posti",
    "priority": "High",
@@ -601,7 +587,7 @@
    "classification": "Inflecting / S1→S2 Probing Bet",
    "step": 2,
    "step_name": "Late Stage Indicator",
-   "route": "5-day Moving Average Turned Up",
+   "route": "10-day Moving Average Turned Up",
    "date": "2026-11-25",
    "confirmation": true,
    "stated_intention_open_lines": 0,
@@ -622,20 +608,6 @@
    "in_classification_file": true
   },
   {
-   "ticker": "CAP-FR",
-   "name": "Capgemini",
-   "priority": "High",
-   "held": false,
-   "classification": "Inflecting / S1→S2 Probing Bet",
-   "step": 1,
-   "step_name": "Early Stage Indicator",
-   "route": "10-day Moving Average Turned Up",
-   "date": null,
-   "confirmation": false,
-   "stated_intention_open_lines": 0,
-   "in_classification_file": true
-  },
-  {
    "ticker": "GRG-GB",
    "name": "Greggs",
    "priority": "High",
@@ -650,6 +622,20 @@
    "in_classification_file": true
   },
   {
+   "ticker": "NIBE.B-SE",
+   "name": "Nibe",
+   "priority": "High",
+   "held": false,
+   "classification": "Inflecting / S1→S2 Probing Bet",
+   "step": 1,
+   "step_name": "Early Stage Indicator",
+   "route": "10-day Moving Average Turned Up",
+   "date": null,
+   "confirmation": false,
+   "stated_intention_open_lines": 0,
+   "in_classification_file": true
+  },
+  {
    "ticker": "STF-FR",
    "name": "STEF",
    "priority": "High",
@@ -658,6 +644,20 @@
    "step": 1,
    "step_name": "Early Stage Indicator",
    "route": "Add on Healthy Retest",
+   "date": null,
+   "confirmation": false,
+   "stated_intention_open_lines": 0,
+   "in_classification_file": true
+  },
+  {
+   "ticker": "ALC-CH",
+   "name": "Alcon",
+   "priority": "High",
+   "held": false,
+   "classification": "Bottoming / S1 Speculative Bet",
+   "step": 0,
+   "step_name": "no step yet",
+   "route": "",
    "date": null,
    "confirmation": false,
    "stated_intention_open_lines": 0,
