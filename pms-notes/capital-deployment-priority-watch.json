@@ -1,7 +1,7 @@
 {
  "_meta": {
   "price_date": "2026-12-04",
-  "written_by": "scripts/capital_deployment_reports.py 1.5-2026-12-05",
+  "written_by": "scripts/capital_deployment_reports.py 1.6-2026-12-06",
   "source": "databases/universe-master.json apm_priority (Notion) + pms-data/daily-classification/latest.json"
  },
  "stocks": [
