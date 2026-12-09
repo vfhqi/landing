@@ -1,10 +1,24 @@
 {
  "_meta": {
-  "price_date": "2026-12-08",
+  "price_date": "2026-12-09",
   "written_by": "scripts/capital_deployment_reports.py 1.6-2026-12-06",
   "source": "databases/universe-master.json apm_priority (Notion) + pms-data/daily-classification/latest.json"
  },
  "stocks": [
+  {
+   "ticker": "IDL-FR",
+   "name": "ID Logistics",
+   "priority": "Very High",
+   "held": true,
+   "classification": "Inflecting / S1→S2 Speculative Bet",
+   "step": 2,
+   "step_name": "Late Stage Indicator",
+   "route": "150-day Moving Average Crossed above the 200-day Moving Average",
+   "date": "2026-12-02",
+   "confirmation": false,
+   "stated_intention_open_lines": 3,
+   "in_classification_file": true
+  },
   {
    "ticker": "ROKO.B-SE",
    "name": "Roko",
@@ -31,20 +45,6 @@
    "date": null,
    "confirmation": false,
    "stated_intention_open_lines": 0,
-   "in_classification_file": true
-  },
-  {
-   "ticker": "IDL-FR",
-   "name": "ID Logistics",
-   "priority": "Very High",
-   "held": true,
-   "classification": "Inflecting / S1→S2 Speculative Bet",
-   "step": 1,
-   "step_name": "Early Stage Indicator",
-   "route": "150-day Moving Average Crossed above the 200-day Moving Average",
-   "date": "2026-12-02",
-   "confirmation": false,
-   "stated_intention_open_lines": 3,
    "in_classification_file": true
   },
   {
@@ -398,6 +398,20 @@
    "in_classification_file": true
   },
   {
+   "ticker": "DSY-FR",
+   "name": "Dassault Systemes",
+   "priority": "High",
+   "held": false,
+   "classification": "Broadening / Early S2 Core Investment",
+   "step": 2,
+   "step_name": "Late Stage Indicator",
+   "route": "Add on Healthy Retest",
+   "date": null,
+   "confirmation": false,
+   "stated_intention_open_lines": 0,
+   "in_classification_file": true
+  },
+  {
    "ticker": "VH2-DE",
    "name": "Friedrich Vorwerk",
    "priority": "High",
@@ -465,20 +479,6 @@
    "date": null,
    "confirmation": false,
    "stated_intention_open_lines": 1,
-   "in_classification_file": true
-  },
-  {
-   "ticker": "DSY-FR",
-   "name": "Dassault Systemes",
-   "priority": "High",
-   "held": false,
-   "classification": "Broadening / Early S2 Core Investment",
-   "step": 1,
-   "step_name": "Early Stage Indicator",
-   "route": "Add on Healthy Retest",
-   "date": null,
-   "confirmation": false,
-   "stated_intention_open_lines": 0,
    "in_classification_file": true
   },
   {
