@@ -65,7 +65,7 @@
    "ticker": "KNOS-GB",
    "name": "Kainos",
    "priority": "Very High",
-   "held": false,
+   "held": true,
    "classification": "Reinforcing / Proven S2 Core Investment",
    "step": 2,
    "step_name": "Late Stage Indicator",
