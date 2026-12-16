@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "price_date": "2026-12-15",
+  "price_date": "2026-12-16",
   "written_by": "scripts/capital_deployment_reports.py 1.6-2026-12-06",
   "source": "databases/universe-master.json apm_priority (Notion) + pms-data/daily-classification/latest.json"
  },
@@ -76,6 +76,20 @@
    "in_classification_file": true
   },
   {
+   "ticker": "BILL-SE",
+   "name": "Billerud",
+   "priority": "Very High",
+   "held": false,
+   "classification": "Broadening / Early S2 Core Investment",
+   "step": 1,
+   "step_name": "Early Stage Indicator",
+   "route": "Add on Healthy Retest",
+   "date": null,
+   "confirmation": false,
+   "stated_intention_open_lines": 0,
+   "in_classification_file": true
+  },
+  {
    "ticker": "CTEC-GB",
    "name": "Convatec",
    "priority": "Very High",
@@ -98,7 +112,7 @@
    "step": 1,
    "step_name": "Early Stage Indicator",
    "route": "200-day Moving Average Turned Up",
-   "date": null,
+   "date": "2026-12-10",
    "confirmation": false,
    "stated_intention_open_lines": 0,
    "in_classification_file": true
@@ -160,20 +174,6 @@
    "in_classification_file": true
   },
   {
-   "ticker": "STG-DK",
-   "name": "Scandinavian Tobacco",
-   "priority": "Very High",
-   "held": false,
-   "classification": "Inflecting / S1→S2 Speculative Bet",
-   "step": 1,
-   "step_name": "Early Stage Indicator",
-   "route": "200-day Moving Average Turned Up",
-   "date": null,
-   "confirmation": false,
-   "stated_intention_open_lines": 0,
-   "in_classification_file": true
-  },
-  {
    "ticker": "BIM-FR",
    "name": "bioMerieux",
    "priority": "Very High",
@@ -207,20 +207,6 @@
    "priority": "Very High",
    "held": false,
    "classification": "Inflecting / S1→S2 Speculative Bet",
-   "step": 0,
-   "step_name": "no step yet",
-   "route": "",
-   "date": null,
-   "confirmation": false,
-   "stated_intention_open_lines": 0,
-   "in_classification_file": true
-  },
-  {
-   "ticker": "BILL-SE",
-   "name": "Billerud",
-   "priority": "Very High",
-   "held": false,
-   "classification": "Broadening / Early S2 Core Investment",
    "step": 0,
    "step_name": "no step yet",
    "route": "",
@@ -328,6 +314,20 @@
    "in_classification_file": true
   },
   {
+   "ticker": "STG-DK",
+   "name": "Scandinavian Tobacco",
+   "priority": "Very High",
+   "held": false,
+   "classification": "Inflecting / S1→S2 Speculative Bet",
+   "step": 0,
+   "step_name": "no step yet",
+   "route": "",
+   "date": null,
+   "confirmation": false,
+   "stated_intention_open_lines": 0,
+   "in_classification_file": true
+  },
+  {
    "ticker": "STMN-CH",
    "name": "Straumann",
    "priority": "Very High",
@@ -381,6 +381,20 @@
    "date": null,
    "confirmation": false,
    "stated_intention_open_lines": 0,
+   "in_classification_file": true
+  },
+  {
+   "ticker": "BURE-SE",
+   "name": "Bure Equity",
+   "priority": "High",
+   "held": false,
+   "classification": "Broadening / Early S2 Core Investment",
+   "step": 2,
+   "step_name": "Late Stage Indicator",
+   "route": "Breakout from the Pivot Point",
+   "date": null,
+   "confirmation": false,
+   "stated_intention_open_lines": 1,
    "in_classification_file": true
   },
   {
@@ -454,20 +468,6 @@
    "in_classification_file": true
   },
   {
-   "ticker": "BURE-SE",
-   "name": "Bure Equity",
-   "priority": "High",
-   "held": false,
-   "classification": "Broadening / Early S2 Core Investment",
-   "step": 1,
-   "step_name": "Early Stage Indicator",
-   "route": "Add on Healthy Retest",
-   "date": null,
-   "confirmation": false,
-   "stated_intention_open_lines": 1,
-   "in_classification_file": true
-  },
-  {
    "ticker": "DNORD-DK",
    "name": "Dampskibsselskabet NORDEN",
    "priority": "High",
@@ -490,20 +490,6 @@
    "step": 1,
    "step_name": "Early Stage Indicator",
    "route": "200-day Moving Average Turned Up",
-   "date": null,
-   "confirmation": false,
-   "stated_intention_open_lines": 0,
-   "in_classification_file": true
-  },
-  {
-   "ticker": "POSTI-FI",
-   "name": "Posti",
-   "priority": "High",
-   "held": false,
-   "classification": "Reinforcing / Proven S2 Core Investment",
-   "step": 1,
-   "step_name": "Early Stage Indicator",
-   "route": "Add on Healthy Retest",
    "date": null,
    "confirmation": false,
    "stated_intention_open_lines": 0,
@@ -724,7 +710,7 @@
    "name": "Nibe",
    "priority": "High",
    "held": false,
-   "classification": "Inflecting / S1→S2 Speculative Bet",
+   "classification": "Broadening / Early S2 Core Investment",
    "step": 0,
    "step_name": "no step yet",
    "route": "",
@@ -739,6 +725,20 @@
    "priority": "High",
    "held": false,
    "classification": "Inflecting / S1→S2 Speculative Bet",
+   "step": 0,
+   "step_name": "no step yet",
+   "route": "",
+   "date": null,
+   "confirmation": false,
+   "stated_intention_open_lines": 0,
+   "in_classification_file": true
+  },
+  {
+   "ticker": "POSTI-FI",
+   "name": "Posti",
+   "priority": "High",
+   "held": false,
+   "classification": "Reinforcing / Proven S2 Core Investment",
    "step": 0,
    "step_name": "no step yet",
    "route": "",
