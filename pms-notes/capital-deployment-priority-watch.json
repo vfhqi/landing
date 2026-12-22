@@ -1,6 +1,6 @@
 {
  "_meta": {
-  "price_date": "2026-12-21",
+  "price_date": "2026-12-22",
   "written_by": "scripts/capital_deployment_reports.py 1.6-2026-12-06",
   "source": "databases/universe-master.json apm_priority (Notion) + pms-data/daily-classification/latest.json"
  },
@@ -44,7 +44,7 @@
    "route": "Add on Healthy Retest",
    "date": null,
    "confirmation": false,
-   "stated_intention_open_lines": 2,
+   "stated_intention_open_lines": 3,
    "in_classification_file": true
   },
   {
@@ -268,7 +268,7 @@
    "route": "",
    "date": null,
    "confirmation": false,
-   "stated_intention_open_lines": 3,
+   "stated_intention_open_lines": 4,
    "in_classification_file": true
   },
   {
@@ -384,6 +384,20 @@
    "in_classification_file": true
   },
   {
+   "ticker": "DNORD-DK",
+   "name": "Dampskibsselskabet NORDEN",
+   "priority": "High",
+   "held": false,
+   "classification": "Reinforcing / Proven S2 Core Investment",
+   "step": 2,
+   "step_name": "Late Stage Indicator",
+   "route": "Breakout from the Pivot Point",
+   "date": null,
+   "confirmation": true,
+   "stated_intention_open_lines": 1,
+   "in_classification_file": true
+  },
+  {
    "ticker": "GRG-GB",
    "name": "Greggs",
    "priority": "High",
@@ -454,20 +468,6 @@
    "in_classification_file": true
   },
   {
-   "ticker": "DNORD-DK",
-   "name": "Dampskibsselskabet NORDEN",
-   "priority": "High",
-   "held": false,
-   "classification": "Reinforcing / Proven S2 Core Investment",
-   "step": 1,
-   "step_name": "Early Stage Indicator",
-   "route": "Breakout from the Pivot Point",
-   "date": null,
-   "confirmation": true,
-   "stated_intention_open_lines": 1,
-   "in_classification_file": true
-  },
-  {
    "ticker": "VH2-DE",
    "name": "Friedrich Vorwerk",
    "priority": "High",
@@ -476,20 +476,6 @@
    "step": 1,
    "step_name": "Early Stage Indicator",
    "route": "150-day Moving Average Crossed above the 200-day Moving Average",
-   "date": null,
-   "confirmation": false,
-   "stated_intention_open_lines": 0,
-   "in_classification_file": true
-  },
-  {
-   "ticker": "MTX-DE",
-   "name": "MTU Aero Engines",
-   "priority": "High",
-   "held": false,
-   "classification": "Inflecting / S1→S2 Speculative Bet",
-   "step": 1,
-   "step_name": "Early Stage Indicator",
-   "route": "200-day Moving Average Turned Up",
    "date": null,
    "confirmation": false,
    "stated_intention_open_lines": 0,
@@ -528,12 +514,12 @@
    "name": "Bechtle",
    "priority": "High",
    "held": false,
-   "classification": "Inflecting / S1→S2 Speculative Bet",
+   "classification": "Restarting Reinforcing / S3 Speculative Bet",
    "step": 0,
    "step_name": "no step yet",
-   "route": "200-day Moving Average Turned Up",
-   "date": "2026-12-11",
-   "confirmation": true,
+   "route": "",
+   "date": null,
+   "confirmation": false,
    "stated_intention_open_lines": 0,
    "in_classification_file": true
   },
@@ -717,6 +703,20 @@
    "date": null,
    "confirmation": false,
    "stated_intention_open_lines": 1,
+   "in_classification_file": true
+  },
+  {
+   "ticker": "MTX-DE",
+   "name": "MTU Aero Engines",
+   "priority": "High",
+   "held": false,
+   "classification": "Bottoming / S1 Speculative Bet",
+   "step": 0,
+   "step_name": "no step yet",
+   "route": "",
+   "date": null,
+   "confirmation": false,
+   "stated_intention_open_lines": 0,
    "in_classification_file": true
   },
   {
