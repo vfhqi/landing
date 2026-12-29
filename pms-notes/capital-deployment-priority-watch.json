@@ -1,24 +1,10 @@
 {
  "_meta": {
-  "price_date": "2026-12-28",
+  "price_date": "2026-12-29",
   "written_by": "scripts/capital_deployment_reports.py 1.6-2026-12-06",
   "source": "databases/universe-master.json apm_priority (Notion) + pms-data/daily-classification/latest.json"
  },
  "stocks": [
-  {
-   "ticker": "BILL-SE",
-   "name": "Billerud",
-   "priority": "Very High",
-   "held": false,
-   "classification": "Broadening / Early S2 Core Investment",
-   "step": 2,
-   "step_name": "Late Stage Indicator",
-   "route": "Add on Healthy Retest",
-   "date": null,
-   "confirmation": false,
-   "stated_intention_open_lines": 0,
-   "in_classification_file": true
-  },
   {
    "ticker": "DIA-IT",
    "name": "DiaSorin",
@@ -90,13 +76,13 @@
    "in_classification_file": true
   },
   {
-   "ticker": "VER-AT",
-   "name": "VERBUND",
+   "ticker": "BILL-SE",
+   "name": "Billerud",
    "priority": "Very High",
    "held": false,
    "classification": "Broadening / Early S2 Core Investment",
-   "step": 2,
-   "step_name": "Late Stage Indicator",
+   "step": 1,
+   "step_name": "Early Stage Indicator",
    "route": "Add on Healthy Retest",
    "date": null,
    "confirmation": false,
@@ -113,22 +99,8 @@
    "step_name": "Early Stage Indicator",
    "route": "Breakout from the Pivot Point",
    "date": null,
-   "confirmation": true,
-   "stated_intention_open_lines": 1,
-   "in_classification_file": true
-  },
-  {
-   "ticker": "ORSTED-DK",
-   "name": "Orsted",
-   "priority": "Very High",
-   "held": false,
-   "classification": "Inflecting / S1→S2 Speculative Bet",
-   "step": 1,
-   "step_name": "Early Stage Indicator",
-   "route": "200-day Moving Average Turned Up",
-   "date": "2026-12-14",
    "confirmation": false,
-   "stated_intention_open_lines": 0,
+   "stated_intention_open_lines": 1,
    "in_classification_file": true
   },
   {
@@ -300,6 +272,20 @@
    "in_classification_file": true
   },
   {
+   "ticker": "ORSTED-DK",
+   "name": "Orsted",
+   "priority": "Very High",
+   "held": false,
+   "classification": "Collapsing / S4 Speculative Bet",
+   "step": 0,
+   "step_name": "no step yet",
+   "route": "",
+   "date": null,
+   "confirmation": false,
+   "stated_intention_open_lines": 0,
+   "in_classification_file": true
+  },
+  {
    "ticker": "RI-FR",
    "name": "Pernod Ricard",
    "priority": "Very High",
@@ -356,6 +342,20 @@
    "in_classification_file": true
   },
   {
+   "ticker": "VER-AT",
+   "name": "VERBUND",
+   "priority": "Very High",
+   "held": false,
+   "classification": "Restarting Reinforcing / S3 Speculative Bet",
+   "step": 0,
+   "step_name": "no step yet",
+   "route": "",
+   "date": null,
+   "confirmation": false,
+   "stated_intention_open_lines": 0,
+   "in_classification_file": true
+  },
+  {
    "ticker": "VIMIAN-SE",
    "name": "Vimian",
    "priority": "Very High",
@@ -378,6 +378,34 @@
    "step": 0,
    "step_name": "no step yet",
    "route": "",
+   "date": null,
+   "confirmation": false,
+   "stated_intention_open_lines": 0,
+   "in_classification_file": true
+  },
+  {
+   "ticker": "DNORD-DK",
+   "name": "Dampskibsselskabet NORDEN",
+   "priority": "High",
+   "held": false,
+   "classification": "Reinforcing / Proven S2 Core Investment",
+   "step": 2,
+   "step_name": "Late Stage Indicator",
+   "route": "Breakout from the Pivot Point",
+   "date": null,
+   "confirmation": true,
+   "stated_intention_open_lines": 1,
+   "in_classification_file": true
+  },
+  {
+   "ticker": "DSY-FR",
+   "name": "Dassault Systemes",
+   "priority": "High",
+   "held": false,
+   "classification": "Broadening / Early S2 Core Investment",
+   "step": 2,
+   "step_name": "Late Stage Indicator",
+   "route": "Add on Healthy Retest",
    "date": null,
    "confirmation": false,
    "stated_intention_open_lines": 0,
@@ -468,20 +496,6 @@
    "in_classification_file": true
   },
   {
-   "ticker": "DNORD-DK",
-   "name": "Dampskibsselskabet NORDEN",
-   "priority": "High",
-   "held": false,
-   "classification": "Reinforcing / Proven S2 Core Investment",
-   "step": 1,
-   "step_name": "Early Stage Indicator",
-   "route": "Breakout from the Pivot Point",
-   "date": null,
-   "confirmation": true,
-   "stated_intention_open_lines": 1,
-   "in_classification_file": true
-  },
-  {
    "ticker": "VH2-DE",
    "name": "Friedrich Vorwerk",
    "priority": "High",
@@ -517,8 +531,8 @@
    "classification": "Inflecting / S1→S2 Speculative Bet",
    "step": 0,
    "step_name": "no step yet",
-   "route": "200-day Moving Average Turned Up",
-   "date": "2026-12-11",
+   "route": "",
+   "date": null,
    "confirmation": true,
    "stated_intention_open_lines": 0,
    "in_classification_file": true
@@ -577,20 +591,6 @@
    "date": null,
    "confirmation": false,
    "stated_intention_open_lines": 2,
-   "in_classification_file": true
-  },
-  {
-   "ticker": "DSY-FR",
-   "name": "Dassault Systemes",
-   "priority": "High",
-   "held": false,
-   "classification": "Broadening / Early S2 Core Investment",
-   "step": 0,
-   "step_name": "no step yet",
-   "route": "",
-   "date": null,
-   "confirmation": true,
-   "stated_intention_open_lines": 0,
    "in_classification_file": true
   },
   {
